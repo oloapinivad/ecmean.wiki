@@ -1,5 +1,3 @@
-Welcome to the ECmean4 wiki!
-
 A few instructions for developers: 
 
 In the workflow, two calls at `flake8` are carried out: the first one produces errors and makes the workflow fail. It actually checks for undefined variables and syntax errors.
