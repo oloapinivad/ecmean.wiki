@@ -16,10 +16,9 @@ It would be important to run those tests BEFORE doing a pull request or a commit
 A very basic way to fix the most of the minor issue that arise from coding is running `autopep8`
 
 ```
-autopep8 --in-place --max-line-length=127 --recursive .
+autopep8 --in-place --max-line-length=127 --recursive ``--aggressive``
 ```
 
-You can add the ``--aggressive`` flag to remove also trailing whitespaces.
 
 
 
